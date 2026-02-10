@@ -1,0 +1,18 @@
+# 🩺 Pre-Deploy Doctor Configuration Example
+# Copy this to 'predeploy.yaml' and modify it for your project.
+
+# Environment variables that MUST be set
+required_env:
+  - DB_URL
+  - SECRET_KEY
+
+# Ports that MUST be available
+required_ports:
+  - 3000
+
+# Kubernetes Safety
+kubernetes:
+  allowed_contexts:
+    - dev-cluster
+    - docker-desktop
+    - minikube
